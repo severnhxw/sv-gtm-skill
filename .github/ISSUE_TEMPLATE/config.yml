@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and show-and-tell
+    url: https://github.com/severnhxw/sv-gtm-skill/discussions
+    about: Ask usage questions, share a decision card, or discuss the methodology.
+  - name: Sensitive security or privacy report
+    url: https://github.com/severnhxw/sv-gtm-skill/security/advisories/new
+    about: Report credentials, private data, or exploitable weaknesses privately.

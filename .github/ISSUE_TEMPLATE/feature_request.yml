@@ -1,0 +1,32 @@
+name: Feature request
+description: Propose an improvement grounded in a real GTM decision problem.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: Decision problem
+      description: What business decision is currently hard or unreliable?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed behavior
+      description: Describe the smallest useful change and its expected output.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Evidence or example
+      description: Link public evidence or provide a fully synthetic example.
+  - type: dropdown
+    attributes:
+      label: Primary module
+      options: [Market, Consumer, Competition, Internal diagnosis, Product strategy, Business case, Pricing, Timeline, Supply, Marketing, Channel, Risk and evidence, Post-launch review, Cross-platform support]
+    validations:
+      required: true
+  - type: checkboxes
+    attributes:
+      label: Contribution
+      options:
+        - label: I may be able to submit a pull request for this change.

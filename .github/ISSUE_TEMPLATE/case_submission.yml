@@ -1,0 +1,30 @@
+name: Synthetic case contribution
+description: Propose a privacy-safe industry example for the community case library.
+title: "[Case]: "
+labels: [example, help wanted]
+body:
+  - type: checkboxes
+    attributes:
+      label: Rights and privacy
+      options:
+        - label: The case is fully synthetic, or I have explicit rights to publish every included detail.
+          required: true
+        - label: The case contains no confidential company information, personal data, credentials, or private URLs.
+          required: true
+  - type: input
+    attributes:
+      label: Industry and product type
+      placeholder: B2B SaaS / AI meeting assistant
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Why this case adds value
+      description: Explain which GTM decision, cost structure, or workflow it helps test.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed synthetic brief
+    validations:
+      required: true
