@@ -1,23 +1,39 @@
-# SV-GTM v2.1 — Marketing & Commercial Operating System for AI Agents
+# SV-GTM v2.1 — AI 产品商业化经营系统
 
-**Turn Codex into a virtual product, brand, marketing, and commercial team: opportunity → psychology → brand → product → content → growth → economics → launch → review.**
+**让 AI 先判断「值不值得做、能不能赚钱」，再回答「怎么上市」。**
 
-> 中文：让 AI 不只会分析市场和计算生意，还能把消费者矛盾转化为注意力、信任、购买和可盈利增长。
+> An evidence-backed GTM operating system for product, brand, marketing, and business decisions—not another launch-plan prompt.
 
 [![Release](https://img.shields.io/github/v/release/severnhxw/sv-gtm-skill)](https://github.com/severnhxw/sv-gtm-skill/releases)
 [![License](https://img.shields.io/github/license/severnhxw/sv-gtm-skill)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/severnhxw/sv-gtm-skill?style=social)](https://github.com/severnhxw/sv-gtm-skill/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/severnhxw/sv-gtm-skill?style=social)](https://github.com/severnhxw/sv-gtm-skill/forks)
 
-[中文](#中文介绍) · [English](#english) · [3-minute demo](examples/portable-espresso-maker.md) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+[同题对比](examples/gtm-prompt-vs-sv-gtm.md) · [3分钟完整案例](examples/portable-espresso-maker.md) · [安装](#3分钟开始) · [English](#english) · [参与贡献](CONTRIBUTING.md)
 
-![SV-GTM decision card](assets/decision-card.svg)
+![普通 GTM Prompt 与 SV-GTM 输出对比](assets/gtm-vs-prompt.svg)
+
+### 一眼看懂
+
+| 完整GTM | 强制算生意 | 17个经营角色 | 决策门禁 |
+|---|---|---|---|
+| 市场→需求→竞争→产品→上市→复盘 | 销量、单台经济、渠道利润、回本点 | 1个总控 + 16个专业Agent | Go / 有条件通过 / 返工 / 暂停 / No-Go |
+
+> **同一个新品 Brief：普通 Prompt 给出“达人种草 + 电商承接”；SV-GTM 给出 12 个月三情景销量、$28 单台贡献利润、30,358 台回本点、获客成本边界和有条件通过决策。** 所有数字均为合成演示。
+
+**→ [查看完整同题对比：普通 GTM Prompt vs SV-GTM](examples/gtm-prompt-vs-sv-gtm.md)**
+
+```text
+$skill-installer install https://github.com/severnhxw/sv-gtm-skill/tree/main/sv-gtm
+```
 
 ## 中文介绍
 
-SV-GTM 不是一个“帮你写上市方案”或“生成几条营销建议”的普通 Prompt。
+SV-GTM 不是一个“帮你写上市方案”或“生成几条营销建议”的 Prompt。
 
-它是一套面向新品商业化的端到端 Agent Skill。v2.1 用三条主链协同经营：**市场机会链**判断做什么，**营销增长链**解释消费者为何关注、相信和购买，**商业经营链**验证增长是否赚钱，并把结论转成上市门禁与持续复盘。
+它是一套面向新品商业化的端到端 Agent Skill：保留市场研究、消费者洞察、竞争分析、内部诊断、产品定义、Business Case、定价、渠道、供应、五点三包和经营复盘，并在 v2.1 增加消费者心理、品牌、内容和增长链。
+
+三条主链协同经营：**市场机会链**判断做什么，**营销增长链**解释消费者为何关注、相信和购买，**商业经营链**验证产品与增长是否赚钱。
 
 > **不只是把产品做出来、推上市，而是判断什么值得做，并把产品做成一门算得过来的生意。**
 
@@ -32,6 +48,8 @@ SV-GTM 不是一个“帮你写上市方案”或“生成几条营销建议”�
 | 只给方案 | 给Go、Conditional Go、Rework、Hold或No-Go |
 | 上市即结束 | T+7/30/60/90/180持续经营复盘 |
 | 营销等于文案和投放 | 心理→品牌→内容→增长→利润形成闭环 |
+
+[打开完整可复现对比案例](examples/gtm-prompt-vs-sv-gtm.md)，查看同一 Brief 如何从泛化建议变成带证据状态、经营模型、返工条件和人工门禁的决策。
 
 ### 为什么值得使用
 
@@ -180,7 +198,7 @@ break-even analysis, launch gates, and a gated decision.
 Label every unsupported number as an assumption.
 ```
 
-See the full [synthetic demo](examples/portable-espresso-maker.md).
+See the [side-by-side comparison](examples/gtm-prompt-vs-sv-gtm.md) or the full [synthetic demo](examples/portable-espresso-maker.md).
 
 ### Typical use cases
 

@@ -2,6 +2,17 @@
 
 All notable changes to SV-GTM are documented here.
 
+## [Unreleased]
+
+### Changed
+
+- Reworked the repository first screen around the complete GTM system, business economics, 17-role architecture, and a three-minute path to value.
+
+### Documentation
+
+- Added a reproducible side-by-side synthetic comparison showing how a one-shot GTM recommendation differs from an evidence-backed SV-GTM operating decision.
+- Added SVG and PNG versions of a shareable comparison visual for the README and external launch content.
+
 ## [2.1.0] - 2026-08-13
 
 ### Added
