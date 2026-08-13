@@ -21,7 +21,7 @@
 
 > **同一个新品 Brief：普通 Prompt 给出“达人种草 + 电商承接”；SV-GTM 给出 12 个月三情景销量、$28 单台贡献利润、30,358 台回本点、获客成本边界和有条件通过决策。** 所有数字均为合成演示。
 
-**→ [查看完整同题对比：普通 GTM Prompt vs SV-GTM](examples/gtm-prompt-vs-sv-gtm.md)**
+**→ [查看完整同题对比](examples/gtm-prompt-vs-sv-gtm.md) · [挑战其中一个假设](https://github.com/severnhxw/sv-gtm-skill/issues/new?template=challenge_assumption.yml)**
 
 ```text
 $skill-installer install https://github.com/severnhxw/sv-gtm-skill/tree/main/sv-gtm

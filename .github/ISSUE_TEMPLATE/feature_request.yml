@@ -22,7 +22,7 @@ body:
   - type: dropdown
     attributes:
       label: Primary module
-      options: [Market, Consumer, Competition, Internal diagnosis, Product strategy, Business case, Pricing, Timeline, Supply, Marketing, Channel, Risk and evidence, Post-launch review, Cross-platform support]
+      options: [Market intelligence, Consumer insight, Consumer psychology, Competition intelligence, Internal diagnosis, Brand strategy, Product strategy, Business case, Content strategy, Growth marketing, Pricing, Timeline, Supply and inventory, Channel strategy, Risk and evidence, Post-launch review, Cross-platform support]
     validations:
       required: true
   - type: checkboxes

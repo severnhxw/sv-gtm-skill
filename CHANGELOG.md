@@ -12,6 +12,7 @@ All notable changes to SV-GTM are documented here.
 
 - Added a reproducible side-by-side synthetic comparison showing how a one-shot GTM recommendation differs from an evidence-backed SV-GTM operating decision.
 - Added SVG and PNG versions of a shareable comparison visual for the README and external launch content.
+- Added a dedicated issue form for evidence-backed challenges to synthetic assumptions, formulas, and decisions.
 
 ## [2.1.0] - 2026-08-13
 

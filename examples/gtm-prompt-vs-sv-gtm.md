@@ -164,7 +164,7 @@ $skill-installer install https://github.com/severnhxw/sv-gtm-skill/tree/main/sv-
 所有缺失数据必须标记为假设，不得虚构事实。
 ```
 
-如果你认为模型中的任何假设不合理，欢迎直接[提交 Issue 挑战它](https://github.com/severnhxw/sv-gtm-skill/issues/new/choose)。专业反驳比礼貌点赞更有价值。
+如果你认为模型中的任何假设不合理，欢迎直接[提交 Issue 挑战它](https://github.com/severnhxw/sv-gtm-skill/issues/new?template=challenge_assumption.yml)。专业反驳比礼貌点赞更有价值。
 
 ---
 

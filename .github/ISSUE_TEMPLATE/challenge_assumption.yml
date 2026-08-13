@@ -1,0 +1,38 @@
+name: Challenge a GTM assumption
+description: Challenge a synthetic case, model assumption, decision gate, or recommendation with evidence.
+title: "[Challenge]: "
+labels: [evidence-quality, needs-validation]
+body:
+  - type: input
+    attributes:
+      label: Case, file, or section
+      description: Link the comparison, example, or rule you are challenging.
+      placeholder: examples/gtm-prompt-vs-sv-gtm.md — Base-case CAC
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Assumption being challenged
+      description: Quote or summarize one specific assumption, formula, threshold, or decision.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Why it may be wrong
+      description: Explain the failure mode, missing variable, or context where it breaks.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Better assumption or method
+      description: Propose a replacement value, range, formula, evidence rule, or decision test.
+  - type: textarea
+    attributes:
+      label: Public evidence
+      description: Add public sources or a fully synthetic counterexample. Do not share private company data.
+  - type: checkboxes
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I removed confidential information, personal data, credentials, and private URLs.
+          required: true
