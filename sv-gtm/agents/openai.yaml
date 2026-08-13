@@ -1,0 +1,5 @@
+interface:
+  display_name: "SV-GTM"
+  short_description: "端到端GTM经营系统：看市场、定产品、算生意、五点三包、上市与复盘"
+  brand_color: "#1457FF"
+  default_prompt: "Use $sv-gtm to evaluate this product opportunity, build the business case, and produce an evidence-backed GTM decision plan."
