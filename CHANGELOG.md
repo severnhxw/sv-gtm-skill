@@ -2,6 +2,25 @@
 
 All notable changes to SV-GTM are documented here.
 
+## [2.1.0] - 2026-08-13
+
+### Added
+
+- A second core operating chain for marketing growth alongside market opportunity and commercial economics.
+- Four specialist agents: Consumer Psychology, Brand Strategy, Content Strategy, and Growth Marketing.
+- Consumer Motivation Map, Trigger Moments, five-layer motivation analysis, and purchase-driver sequencing.
+- Brand Positioning Canvas with Category, Tension, Enemy, Promise, RTB, distinctive assets, and mental availability.
+- Stop / Stay / Believe / Want / Act content gates and reusable Content Territories.
+- Four-layer growth model, Media Role Matrix, creative diagnostics, experiment rules, and weak-data decision labels.
+- Demand Creation and Demand Capture accounts with separate metrics and review logic.
+- A Marketing × Business Case loop connecting CAC, CVR, organic share, contribution profit, and budget limits.
+
+### Changed
+
+- Expanded the architecture from one generic Marketing Agent to 16 specialist agents plus one Orchestrator.
+- Added marketing-specific schemas, acceptance criteria, and targeted rework routes.
+- Updated the report structure, operating workflow, interface metadata, and bilingual README for v2.1.
+
 ## [1.0.0] - 2026-08-13
 
 ### Added
@@ -14,4 +33,5 @@ All notable changes to SV-GTM are documented here.
 - Bilingual project documentation and a privacy-safe synthetic demo.
 - Community health files, contribution templates, validation workflow, and public roadmap.
 
+[2.1.0]: https://github.com/severnhxw/sv-gtm-skill/releases/tag/v2.1.0
 [1.0.0]: https://github.com/severnhxw/sv-gtm-skill/releases/tag/v1.0.0

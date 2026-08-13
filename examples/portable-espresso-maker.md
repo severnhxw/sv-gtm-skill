@@ -23,7 +23,34 @@ Target users are commuters, road-trip travelers, campers, and office workers who
 
 **Evidence state:** to validate through live market research, prototype testing, and channel experiments.
 
-## 3. Product definition
+## 3. Consumer psychology
+
+### Synthetic Consumer Motivation Map
+
+| Audience | Trigger | Surface need | Deeper motive | Emotional/identity value | Purchase barrier |
+|---|---|---|---|---|---|
+| Frequent road traveler | A disappointing coffee stop on a long trip | Reliable espresso away from home | Regain control over a daily ritual | “I do not compromise just because I travel” | Doubts about heat, pressure, and cleaning |
+| Hybrid office worker | Returning to a shared office several days a week | Better coffee without a full machine | Preserve a personal routine in an impersonal space | Competent, prepared, quality-conscious | Device weight and social awkwardness |
+| Occasional camper | Planning a weekend trip with friends | Convenient premium coffee outdoors | Make the trip feel considered and memorable | Be the person who improves the group experience | Battery life and durability |
+
+**Priority purchase-driver chain:** visual proof earns attention → scenario relevance creates interest → comparison content triggers search → repeatable extraction tests build belief → a low-risk launch offer prompts purchase.
+
+All motivations are hypotheses pending interviews, search analysis, and prototype observation.
+
+## 4. Brand and product definition
+
+### Synthetic Brand Positioning Canvas
+
+| Field | Hypothesis |
+|---|---|
+| Category | Portable espresso system |
+| Target | People who value a real espresso ritual outside the kitchen |
+| Consumer tension | “I want café-level control while moving, but portable coffee usually means accepting a worse experience.” |
+| Enemy | The assumption that portability must mean weak, inconsistent coffee |
+| Brand promise | A dependable espresso ritual wherever the day takes you |
+| Reason to believe | Measured heat/pressure consistency, transparent brew tests, cleanability demonstrations, verified user trials |
+| Distinctive assets | Compact cylindrical silhouette, visible extraction moment, a repeatable “first sip anywhere” demonstration |
+| Mental availability | Road trips, office returns, hotel mornings, camping preparation, practical gifting |
 
 | Tier | Role | Synthetic price | Core promise |
 |---|---|---:|---|
@@ -33,7 +60,30 @@ Target users are commuters, road-trip travelers, campers, and office workers who
 
 Recommended focus: **Standard tier** as the hero SKU. Base risks weakening the core “espresso anywhere” promise; Premium should follow only after willingness-to-pay validation.
 
-## 4. Twelve-month synthetic forecast
+## 5. Content and growth system
+
+### Content Territories
+
+| Territory | Example hook | Proof | Native format | Primary KPI |
+|---|---|---|---|---|
+| Espresso without the kitchen | “Can a device this small hold temperature for a real extraction?” | Instrumented side-by-side test | Short demonstration video | 3-second hold, completion rate |
+| The ritual travels with you | “The first good coffee at a place with no café nearby” | Real travel scenario and uncut setup | Creator story / search guide | Saves, branded search lift |
+| Designed against portable compromise | “Three reasons portable brewers disappoint—and the engineering response” | Teardown, repeatability and cleaning evidence | Long-form review | Qualified visits, assisted conversion |
+
+Every execution must pass Stop, Stay, Believe, Want, and Act. A claim about café-level results cannot pass the Believe gate until prototype evidence supports it.
+
+### Synthetic Media Role Matrix
+
+| Channel | Role | Audience | KPI | Scale condition |
+|---|---|---|---|---|
+| Search-oriented creator content | Create and clarify demand | Travelers and comparison shoppers | Search lift, saves, qualified visits | Repeated lift across two content cohorts |
+| Short-form video | Expand demand and test hooks | Broad coffee-interest audiences | Hold rate, CTR, incremental visits | Winning hooks retain positive contribution after paid amplification |
+| Amazon | Capture high-intent demand | Category and competitor searchers | CVR, CAC, contribution profit | CVR and return rate stay inside Base-case guardrails |
+| DTC | Explain, bundle, and retain | Proof-seeking buyers and gift shoppers | AOV, email capture, repeat/referral | Bundle margin offsets incremental acquisition cost |
+
+Demand Creation and Demand Capture use separate budgets and measurement windows. The initial paid-acquisition ceiling is **$34 per retained unit** in the Base case; this is a model assumption, not a recommended real-world benchmark.
+
+## 6. Twelve-month synthetic forecast
 
 | Scenario | Net units | Net ASP | Net revenue |
 |---|---:|---:|---:|
@@ -43,7 +93,7 @@ Recommended focus: **Standard tier** as the hero SKU. Base risks weakening the c
 
 The model must later split units by month and apply launch-ramp, seasonality, promotion, channel-coverage, and supply-fulfillment factors. These totals are model inputs, not observed demand.
 
-## 5. Base-case unit economics
+## 7. Base-case unit economics
 
 | Item | Synthetic value per retained unit |
 |---|---:|
@@ -64,7 +114,7 @@ Break-even units = $850,000 / $28.00 = 30,358 retained units
 
 Under the synthetic monthly ramp, cumulative contribution profit crosses fixed investment in **Month 9**.
 
-## 6. Sensitivity
+## 8. Sensitivity
 
 | Change from base | Contribution profit per unit | Decision impact |
 |---|---:|---|
@@ -75,7 +125,7 @@ Under the synthetic monthly ramp, cumulative contribution profit crosses fixed i
 
 Most sensitive variable: **Net ASP**, followed by **CAC**.
 
-## 7. Five launch gates
+## 9. Five launch gates
 
 | Gate | Business condition | Synthetic decision |
 |---|---|---|
@@ -85,7 +135,7 @@ Most sensitive variable: **Net ASP**, followed by **CAC**.
 | Launch | Price, channel, claims, supply, and measurement ready | Conditional Go |
 | First repricing | Evaluate elasticity, contribution margin, inventory, and competitor response | Human Gate |
 
-## 8. Decision card
+## 10. Decision card
 
 ```text
 PRODUCT         Portable Espresso Maker
@@ -103,8 +153,8 @@ TOP RISK        Net ASP and CAC sensitivity
 3. Validate heating, battery, cleaning, and return-rate assumptions before GR2.
 4. Obtain Human Gate approval for final price, production quantity, claims, and launch budget.
 
-## 9. What the Skill prevented
+## 11. What the Skill prevented
 
-A generic launch plan might have moved directly to influencer content and Amazon activation. SV-GTM exposed that the product only becomes investable when price integrity, CAC, reliability, and returns remain inside explicit limits.
+A generic launch plan might have moved directly to influencer content and Amazon activation. SV-GTM v2.1 forces a different chain: explain the trigger and tension, define a promise the product can prove, make every content idea pass attention and belief gates, assign each channel a role, and scale only while CAC, reliability, returns, and contribution profit remain inside explicit limits.
 
 Try the same workflow with your own anonymized brief, or challenge one assumption in an [Issue](https://github.com/severnhxw/sv-gtm-skill/issues).

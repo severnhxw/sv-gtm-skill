@@ -1,4 +1,11 @@
-# SV-GTM 10层经营工作流
+# SV-GTM v2.1｜三链协同的10层经营工作流
+
+三条主链同时服务同一个经营决策：
+- 市场机会链：市场 -> 需求 -> 竞争 -> 自身 -> 产品机会。
+- 营销增长链：消费者洞察 -> 心理动机 -> 品牌 -> 内容 -> 增长。
+- 商业经营链：产品 -> Business Case -> 定价/渠道/供应 -> 上市 -> 复盘。
+
+营销增长链和商业经营链必须通过CAC、CVR、自然流量、贡献利润与预算上限双向校验。
 
 ## 目录
 1. Brief
@@ -6,7 +13,7 @@
 3. 看需求
 4. 看竞争
 5. 看自己
-6. 定产品
+6. 定品牌与产品
 7. 算生意
 8. 定节奏
 9. 三包与作战
@@ -37,6 +44,8 @@
 - 技术匹配
 - 差异化空间
 
+再进入Consumer Psychology：按功能、场景、情绪、身份、社交五层拆解动机，识别Trigger Moment、购买阻碍，以及关注/兴趣/搜索/相信/购买的驱动因素。详细规则见marketing-growth.md。
+
 ## 4. 看竞争
 竞争分析分四层：
 1. 品牌竞争：心智、品牌资产、目标人群
@@ -58,7 +67,11 @@
 
 SWOT必须引用前述证据；优势要对应需求TOP项，劣势要对应真实基因缺口。
 
-## 6. 定产品
+## 6. 定品牌与产品
+先完成Brand Positioning Canvas：Category、Target、Consumer Tension、Enemy、唯一Brand Promise、Reason to Believe、Distinctive Assets、Mental Availability。
+
+定位不能只写泛化形容词；必须说明取舍和竞争定义。品牌承诺进入产品定义作为强制验收项。
+
 先定义产品角色：规模款 / 利润款 / 爆品 / 旗舰款 / 入门款 / 套装款 / 耗材款 / 防守款 / 技术款 / 清货款。
 
 默认三档：基础版 / 标准版 / 高配版。
@@ -120,6 +133,8 @@ SWOT必须引用前述证据；优势要对应需求TOP项，劣势要对应真�
 ## 9. 三包与作战
 三包必须能直接被销售、渠道、电商、内容、投放使用。
 
+营销包必须先完成Consumer Motivation Map、Brand Positioning Canvas、Content Territories、五个Attention Gates、Media Role Matrix、双账户预算和实验清单。平台内容必须按平台行为原生设计。
+
 GTM作战至少包含：
 - 渠道角色
 - 首发节奏
@@ -132,6 +147,8 @@ GTM作战至少包含：
 - 大促
 - 销售培训
 - 供应链配合
+
+Growth Marketing必须把媒介与转化参数回写Business Case，以可承受CAC和贡献利润约束加码。所有弱数据判断标记为Data / Signal / Pattern / Judgment / Bet；Bet需设置验证周期与止损线。
 
 ## 10. 经营复盘
 默认节奏：

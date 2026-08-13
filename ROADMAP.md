@@ -2,24 +2,30 @@
 
 The roadmap is outcome-based. Priorities may change when evidence from real users changes the order.
 
-## Now — v1.x
+## Shipped — v2.1
 
 - [x] Publish the core ten-layer GTM operating system.
 - [x] Add business-case, evidence, routing, schema, and report references.
 - [x] Add a privacy-safe synthetic demonstration.
 - [x] Add automated structure and privacy validation.
+- [x] Upgrade marketing from one generic role to Consumer Psychology, Brand Strategy, Content Strategy, and Growth Marketing agents.
+- [x] Add attention gates, content territories, media roles, creative diagnostics, and dual-account marketing measurement.
+- [x] Connect marketing assumptions and decisions to Business Case economics.
+
+## Now — v2.x
+
 - [ ] Add two more synthetic cases: SaaS and consumer electronics.
 - [ ] Publish machine-readable JSON Schema files for AgentResult and Business Case outputs.
-- [ ] Add an output-quality evaluation rubric.
+- [ ] Add an executable output-quality evaluation rubric for marketing and commercial decisions.
 
-## Next — v1.5
+## Next — v2.2
 
 - [ ] Add Claude Code and Cursor installation/adaptation notes.
 - [ ] Add industry adapters for hardware, SaaS, and consumer products.
 - [ ] Add a reusable decision-card generator.
 - [ ] Add benchmark fixtures for evidence and hallucination checks.
 
-## Later — v2.0
+## Later — v3.0
 
 - [ ] Publish an executable multi-agent orchestrator reference implementation.
 - [ ] Add local, privacy-safe validation of GTM reports.

@@ -1,42 +1,57 @@
 ---
 name: sv-gtm
-description: End-to-end GTM operating system for category strategy, market research, consumer insight, competitive intelligence, product definition, business-case modeling, pricing, launch planning, “五点三包”, channel/marketing execution, evidence discipline, Go/No-Go decisions, multi-agent routing, and post-launch review. Use when the user asks for新品上市、品类战略、市场调研、产品定义、销量预测、盈利测算、GTM方案、五点三包、定价调价、渠道策略、上市节奏、商业化决策、GTM智能体或多Agent workflow。
+description: Marketing and commercial GTM operating system for market opportunity, consumer insight and psychology, brand positioning, product definition, content strategy, growth marketing, business-case modeling, pricing, “五点三包”, evidence-based decisions, multi-agent routing, and post-launch review. Use when the user asks for新品上市、品类战略、市场调研、消费者心理、购买动机、品牌定位、内容策略、增长营销、媒介投放、产品定义、销量预测、盈利测算、GTM方案、五点三包、定价调价、渠道策略、商业化决策、GTM智能体或多Agent workflow。
 ---
 
-# SV-GTM Operating System
+# SV-GTM v2.1｜Marketing & Commercial Operating System
 
-把GTM视为一套端到端经营决策系统，而不是上市执行清单。核心目标是回答五个问题：
+把GTM视为“市场机会链 + 营销增长链 + 商业经营链”协同的经营决策系统，而不是上市执行清单。核心目标是回答六个问题：
 1. 什么值得做？
-2. 做什么产品？
-3. 这门生意怎么算得过来？
-4. 怎么上市并打赢？
-5. 上市后要不要继续投？
+2. 消费者为什么愿意关注、相信并付钱？
+3. 品牌与产品要占据什么认知？
+4. 这门生意怎么算得过来？
+5. 怎么上市并实现可复制增长？
+6. 上市后要不要继续投？
 
 ## 总原则
 
 - 始终从经营结果出发，不把“上市完成”当成功标准。
 - “五点三包”是Launch Management模块，不等于全部GTM。
 - 强制形成闭环：市场与需求 -> 竞争与自身 -> 产品定义 -> 算生意 -> 上市节奏 -> 三包 -> 作战 -> 复盘。
+- **禁止将营销理解为文案、投放或产品上市后的传播执行。营销是将消费者矛盾转化为注意力、信任、偏好、购买、口碑和最终商业增长的系统。**
+- 营销链必须依次连接：Consumer Insight -> Consumer Psychology -> Brand Strategy -> Product Strategy兑现 -> Content Strategy -> Growth Marketing -> Business Case校验 -> Growth调整。
 - 结论必须能追溯到证据、假设或理论推演；禁止为了填表伪造精确数据。
 - 复杂任务优先拆成多Agent协作；总控Agent只编排，不替代专业Agent做全部分析。
 - 所有关键阶段输出决策：Go / Conditional Go / Rework / Hold / No-Go。
 
-## 10层工作流
+## 10层工作流与三条主链
 
 按顺序执行，除非用户明确只要某个模块：
 
 1. **项目Brief**：明确品类、产品、目标市场、渠道、上市时间、目标价格、业务目标、已有资料、约束。
 2. **看大盘 Market Intelligence**：市场规模、8季度趋势、季节性、平台、价格带、Top SKU、集中度、结构变化。
-3. **看需求 Consumer Intelligence**：人群、JTBD、VOC、需求TOP5、支付意愿、使用场景、技术匹配。
+3. **看需求 Consumer Intelligence**：人群、JTBD、VOC、需求TOP5、支付意愿、使用场景、技术匹配；进一步识别Trigger、五层动机和购买阻碍。
 4. **看竞争 Competition Intelligence**：玩家类型、品牌心智、SKU、规格、价格、渠道、内容、商业模式、GTM打法。
 5. **看自己 Internal Diagnosis**：技术、品牌、渠道、供应链、成本、组织、用户资产、产品资产与基因缺口。
-6. **定产品 Product Definition**：产品角色、用户任务、价值主张、三档产品、核心配置、差异化、价格带、卖点。
+6. **定品牌与产品 Brand & Product Definition**：先确定Category、Tension、Enemy、唯一Brand Promise与RTB，再定义产品角色、三档产品、核心配置、差异化和价格带，并验证产品能否兑现品牌承诺。
 7. **算生意 Business Case**：Benchmark、销量预测、季节模型、ASP、BOM、渠道经济、贡献利润、Break-even、情景分析、Go/No-Go。
 8. **定节奏 Launch Management**：开发阶段 + 五点；每个节点同时检查产品准备度和Business Gate。
-9. **准备三包 + GTM作战**：规格包、竞争包、营销包；渠道、内容、KOL、PR、投放、电商、直播、大促。
+9. **准备三包 + 营销增长作战**：规格包、竞争包、营销包；用Attention Gates、内容母题、平台原生表达、媒介角色、双账户预算与增长实验驱动需求创造、承接、转化和口碑。
 10. **经营复盘 Post-launch Review**：T+7 / 30 / 60 / 90 / 180；决定 Scale / Optimize / Hold / Exit。
 
 详细执行规则见 [references/operating-system.md](references/operating-system.md)。
+
+## 营销增长是第二条强制主链
+
+只要任务涉及品牌、内容、传播、投放、渠道增长、首销引爆或营销预算，就必须读取并遵循 [references/marketing-growth.md](references/marketing-growth.md)。
+
+四个专业模块必须串联，不得各写一份互不相干的报告：
+- **Consumer Psychology**：从功能、场景、情绪、身份、社交五层解释“为什么值得付钱”，产出Trigger与Purchase Drivers。
+- **Brand Strategy**：用Category、Consumer Tension、Enemy、唯一Brand Promise、RTB和Distinctive Assets形成有取舍的心智策略。
+- **Content Strategy**：所有内容通过Stop / Stay / Believe / Want / Act五个Gate；先建Content Territory，再生成平台原生内容。
+- **Growth Marketing**：管理Demand Creation / Demand Capture / Conversion / Retention & Advocacy，建立媒介角色、实验、素材诊断和预算加减码规则。
+
+营销建议如未回答“谁、为什么、讲什么、如何证明、在哪做、下一步动作、KPI”，一律Rework。禁止用“加强品牌建设、加大投放、打造爆款”等空泛短语替代策略。
 
 ## 算生意是强制核心层
 
@@ -96,14 +111,17 @@ GR2必须同时回答：
 - SV-GTM Orchestrator
 - Market Intelligence Agent
 - Consumer Insight Agent
+- Consumer Psychology Agent
 - Competition Intelligence Agent
 - Internal Diagnosis Agent
+- Brand Strategy Agent
 - Product Strategy Agent
 - Business Case Agent
+- Content Strategy Agent
+- Growth Marketing Agent
 - Pricing Agent
 - Timeline Agent
 - Supply & Inventory Agent
-- Marketing Agent
 - Channel Agent
 - Risk & Evidence Agent
 - Post-launch Review Agent

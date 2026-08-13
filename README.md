@@ -1,8 +1,8 @@
-# SV-GTM — The Business-First GTM Skill for AI Agents
+# SV-GTM v2.1 — Marketing & Commercial Operating System for AI Agents
 
-**Turn Codex into a product commercialization team: market intelligence → product definition → unit economics → launch gates → Go/No-Go → post-launch review.**
+**Turn Codex into a virtual product, brand, marketing, and commercial team: opportunity → psychology → brand → product → content → growth → economics → launch → review.**
 
-> 中文：让 AI 不只会写上市方案，还会判断产品值不值得做、能不能赚钱。
+> 中文：让 AI 不只会分析市场和计算生意，还能把消费者矛盾转化为注意力、信任、购买和可盈利增长。
 
 [![Release](https://img.shields.io/github/v/release/severnhxw/sv-gtm-skill)](https://github.com/severnhxw/sv-gtm-skill/releases)
 [![License](https://img.shields.io/github/license/severnhxw/sv-gtm-skill)](LICENSE)
@@ -15,9 +15,9 @@
 
 ## 中文介绍
 
-SV-GTM 不是一个“帮你写上市方案”的普通 Prompt。
+SV-GTM 不是一个“帮你写上市方案”或“生成几条营销建议”的普通 Prompt。
 
-它是一套面向新品商业化的端到端 Agent Skill：先判断市场和需求，再定义产品与竞争策略；强制计算销量、单台经济性、渠道利润和回本点；最后把结论转成上市节奏、营销作战、决策门禁和上市后复盘。
+它是一套面向新品商业化的端到端 Agent Skill。v2.1 用三条主链协同经营：**市场机会链**判断做什么，**营销增长链**解释消费者为何关注、相信和购买，**商业经营链**验证增长是否赚钱，并把结论转成上市门禁与持续复盘。
 
 > **不只是把产品做出来、推上市，而是判断什么值得做，并把产品做成一门算得过来的生意。**
 
@@ -28,17 +28,21 @@ SV-GTM 不是一个“帮你写上市方案”的普通 Prompt。
 | 输出市场与营销建议 | 输出完整商业化决策链 |
 | 先定义产品，再看赚不赚钱 | 从目标ASP与贡献利润倒推BOM和规格 |
 | 不确定数字也可能写得很精确 | 强制标记事实、估算、推演、假设和待验证 |
-| 一个Agent包办全部工作 | 14个专业角色按依赖协作并独立审查 |
+| 一个Agent包办全部工作 | 16个专业Agent + 1个Orchestrator按依赖协作 |
 | 只给方案 | 给Go、Conditional Go、Rework、Hold或No-Go |
 | 上市即结束 | T+7/30/60/90/180持续经营复盘 |
+| 营销等于文案和投放 | 心理→品牌→内容→增长→利润形成闭环 |
 
 ### 为什么值得使用
 
 - **从机会到经营闭环**：覆盖市场、消费者、竞争、自身能力、产品定义、商业测算、上市和复盘。
+- **营销成为第二条主链**：Consumer Psychology、Brand Strategy、Content Strategy和Growth Marketing不是零散建议，而是前后依赖的系统。
+- **内容有硬门禁**：每个方向必须通过Stop / Stay / Believe / Want / Act，并明确受众、Trigger、Hook、证据、平台、CTA和KPI。
+- **增长受利润约束**：Demand Creation和Demand Capture分账经营；CAC、CVR和媒介假设必须回写Business Case。
 - **强制“算生意”**：12个月销量、Unit Economics、渠道经济、贡献利润、Break-even和敏感性分析是核心层。
 - **倒着定义产品**：从目标ASP与贡献利润反推可承受的获客、渠道、售后和BOM成本。
 - **证据纪律**：明确区分事实、估算区间、理论推演、策略假设和待验证项。
-- **多Agent原生设计**：内置Orchestrator、市场、消费者、竞争、产品、财务、定价、供应、渠道、营销、风险和复盘等角色。
+- **17角色原生设计**：内置Orchestrator，以及市场、洞察、心理、品牌、竞争、产品、财务、内容、增长、定价、供应、渠道、风险和复盘等专业Agent。
 - **可局部返工**：Business Case不成立时只退回产品、定价或渠道模块，不推倒整份方案。
 - **Human Gate**：最终价格、量产、上市日期、重大投入和退出仍由人批准。
 
@@ -57,8 +61,8 @@ $skill-installer install https://github.com/severnhxw/sv-gtm-skill/tree/main/sv-
 ```text
 使用 $sv-gtm 分析一个售价199美元的便携咖啡机新品。
 市场：美国；渠道：Amazon + DTC。
-请完成产品定义、12个月销量、单位经济性、Break-even、
-五点三包和Go/No-Go建议。
+请完成消费者购买动机、品牌定位、产品定义、内容母题、
+增长模型、12个月销量、单位经济性、Break-even、五点三包和Go/No-Go建议。
 未提供的数据必须标记为假设，不得虚构事实。
 ```
 
@@ -72,17 +76,25 @@ cp -R sv-gtm-skill/sv-gtm ~/.codex/skills/sv-gtm
 
 完整效果见[便携咖啡机合成案例](examples/portable-espresso-maker.md)。案例只用于展示框架，所有数字均为合成假设。
 
-### 十层工作流
+### 三条主链与十层工作流
+
+```text
+市场机会链：市场 → 需求 → 竞争 → 自身 → 产品机会
+营销增长链：洞察 → 心理 → 品牌 → 内容 → 增长
+商业经营链：产品 → Business Case → 上市 → 复盘
+                         ↑        ↓
+                   CAC / CVR / 贡献利润
+```
 
 1. 项目Brief
 2. Market Intelligence：看大盘
 3. Consumer Intelligence：看需求
 4. Competition Intelligence：看竞争
 5. Internal Diagnosis：看自己
-6. Product Definition：定产品
+6. Brand & Product Definition：定品牌、定产品
 7. Business Case：算生意
 8. Launch Management：定节奏与“五点”
-9. 三包与GTM作战
+9. 三包、营销增长与GTM作战
 10. Post-launch Review：经营复盘
 
 ### 适合谁
@@ -115,6 +127,7 @@ sv-gtm-skill/
     ├── agents/openai.yaml
     └── references/
         ├── operating-system.md
+        ├── marketing-growth.md
         ├── business-case.md
         ├── evidence-rules.md
         ├── agent-routing.md
@@ -130,9 +143,9 @@ sv-gtm-skill/
 
 ## English
 
-SV-GTM is not another prompt that produces a polished launch plan.
+SV-GTM is not another prompt that produces a polished launch plan or generic marketing ideas.
 
-It is an end-to-end Agent Skill for product commercialization. It connects market intelligence, consumer needs, competitive strategy, internal capability, product definition, business-case modeling, launch execution, evidence governance, decision gates, multi-agent orchestration, and post-launch review.
+It is an end-to-end Agent Skill for product commercialization. v2.1 connects three operating chains: market opportunity, marketing growth, and commercial economics. Consumer tension becomes brand promise, content, demand creation, conversion, advocacy, and finally profit-tested growth.
 
 > **SV-GTM makes an AI agent calculate the business before recommending the launch.**
 
@@ -140,6 +153,9 @@ It is an end-to-end Agent Skill for product commercialization. It connects marke
 
 - **End-to-end, not launch-only** — Start before product definition and continue after launch.
 - **Business case is mandatory** — Forecasting, unit economics, contribution profit, channel economics, break-even, and sensitivity analysis sit at the center.
+- **Marketing is a core operating chain** — Consumer Psychology, Brand Strategy, Content Strategy, and Growth Marketing work in sequence instead of producing disconnected reports.
+- **Content has acceptance gates** — Stop, Stay, Believe, Want, and Act turn attention into an auditable system.
+- **Growth closes the economics loop** — CAC, CVR, organic share, and media assumptions flow into the business case; affordable CAC and contribution profit flow back into budget decisions.
 - **Economics shape the product** — Target ASP and contribution margin constrain CAC, channel cost, after-sales cost, BOM, and specifications.
 - **Evidence-aware by design** — Facts, estimates, model outputs, strategic assumptions, and validation gaps stay separate.
 - **Multi-agent ready** — Specialist roles, dependencies, review, and rework replace one overloaded agent.
@@ -158,7 +174,8 @@ Restart Codex, then run:
 
 ```text
 Use $sv-gtm to assess a $199 portable espresso maker for the US market.
-Build a 12-month forecast, unit economics, channel economics,
+Map purchase triggers, define the brand position and content territories,
+design profitable growth, then build the forecast, unit economics,
 break-even analysis, launch gates, and a gated decision.
 Label every unsupported number as an assumption.
 ```
@@ -170,6 +187,10 @@ See the full [synthetic demo](examples/portable-espresso-maker.md).
 - Category-entry and product-opportunity assessment
 - Product positioning and tier design
 - Competitive intelligence and attack/defense strategy
+- Consumer motivation, trigger, tension, and purchase-driver mapping
+- Brand positioning, distinctive assets, and reason-to-believe design
+- Content territories and Stop/Stay/Believe/Want/Act evaluation
+- Demand creation/capture, media roles, creative diagnosis, and growth experiments
 - 12-month sales and GMV forecasting
 - Unit economics and contribution-margin modeling
 - Channel-role and channel-profitability design

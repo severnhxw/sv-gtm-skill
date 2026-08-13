@@ -55,6 +55,33 @@
 }
 ```
 
+## Consumer Psychology Output
+```json
+{
+  "motivation_map": [
+    {
+      "audience": "",
+      "trigger": "",
+      "functional_need": "",
+      "scenario_need": "",
+      "emotional_need": "",
+      "identity_need": "",
+      "social_need": "",
+      "purchase_barrier": "",
+      "evidence_status": "fact|estimate|inference|hypothesis|needs_validation"
+    }
+  ],
+  "purchase_drivers": {
+    "attention": [],
+    "interest": [],
+    "search": [],
+    "belief": [],
+    "purchase": []
+  },
+  "priority_tensions": []
+}
+```
+
 ## Competition Output
 ```json
 {
@@ -67,6 +94,30 @@
   "weaknesses": [],
   "attack_strategy": [],
   "defense_strategy": []
+}
+```
+
+## Brand Strategy Output
+```json
+{
+  "category": "",
+  "target": "",
+  "consumer_tension": "",
+  "enemy": "",
+  "brand_promise": "",
+  "reasons_to_believe": {
+    "technology": [],
+    "product": [],
+    "expert": [],
+    "user": [],
+    "social_proof": []
+  },
+  "distinctive_assets": [],
+  "mental_availability": [],
+  "positioning_line": "",
+  "consumer_mind_line": "",
+  "competitive_definition_line": "",
+  "product_fulfillment_checks": []
 }
 ```
 
@@ -96,6 +147,82 @@
   "sensitivity": [],
   "decision": "Go|Conditional Go|Rework|Hold|No-Go",
   "conditions": []
+}
+```
+
+## Content Strategy Output
+```json
+{
+  "content_territories": [
+    {
+      "territory": "",
+      "strategic_role": "",
+      "brand_asset_built": "",
+      "directions": [
+        {
+          "audience": "",
+          "trigger": "",
+          "hook": "",
+          "tension": "",
+          "message": "",
+          "proof": [],
+          "format": "",
+          "platform": "",
+          "cta": "",
+          "kpi": [],
+          "attention_gates": {
+            "stop": "pass|rework",
+            "stay": "pass|rework",
+            "believe": "pass|rework",
+            "want": "pass|rework",
+            "act": "pass|rework"
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+## Growth Marketing Output
+```json
+{
+  "growth_model": {
+    "demand_creation": [],
+    "demand_capture": [],
+    "conversion": [],
+    "retention_advocacy": []
+  },
+  "media_role_matrix": [
+    {
+      "channel": "",
+      "role": "",
+      "audience": "",
+      "content": "",
+      "funnel_stage": "",
+      "kpis": [],
+      "budget": "",
+      "scale_condition": "",
+      "stop_condition": ""
+    }
+  ],
+  "accounts": {
+    "demand_creation": {"budget":"","kpis":[],"review_window":""},
+    "demand_capture": {"budget":"","kpis":[],"review_window":""}
+  },
+  "experiments": [],
+  "creative_diagnosis": [],
+  "economics_inputs": {
+    "cpm": "",
+    "ctr": "",
+    "cvr": "",
+    "cac": "",
+    "organic_share": "",
+    "repeat_rate": ""
+  },
+  "affordable_cac": "",
+  "contribution_profit_guardrail": "",
+  "decision": "scale|optimize|hold|stop"
 }
 ```
 
