@@ -10,15 +10,22 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / "sv-gtm" / "SKILL.md"
+SKILLS = {
+    "sv-gtm": ROOT / "sv-gtm" / "SKILL.md",
+    "sv-gtm-business-case": ROOT / "sv-gtm-business-case" / "SKILL.md",
+}
 REQUIRED = [
     ROOT / "README.md",
     ROOT / "LICENSE",
     ROOT / "CONTRIBUTING.md",
     ROOT / "CODE_OF_CONDUCT.md",
     ROOT / "SECURITY.md",
-    SKILL,
+    *SKILLS.values(),
     ROOT / "sv-gtm" / "agents" / "openai.yaml",
+    ROOT / "sv-gtm-business-case" / "agents" / "openai.yaml",
+    ROOT / "sv-gtm-business-case" / "assets" / "sv-gtm-business-case-template.xlsx",
+    ROOT / "sv-gtm-business-case" / "references" / "input-schema.json",
+    ROOT / "sv-gtm-business-case" / "references" / "output-schema.json",
 ]
 
 DENY_PATTERNS = {
@@ -48,18 +55,18 @@ def tracked_files() -> list[Path]:
         return [p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts]
 
 
-def validate_skill_frontmatter(errors: list[str]) -> None:
-    text = SKILL.read_text(encoding="utf-8")
+def validate_skill_frontmatter(skill_name: str, skill_path: Path, errors: list[str]) -> None:
+    text = skill_path.read_text(encoding="utf-8")
     match = re.match(r"\A---\n(.*?)\n---\n", text, re.S)
     if not match:
-        errors.append("sv-gtm/SKILL.md has no valid YAML frontmatter block")
+        errors.append(f"{skill_path.relative_to(ROOT)} has no valid YAML frontmatter block")
         return
     frontmatter = match.group(1)
     keys = [line.split(":", 1)[0].strip() for line in frontmatter.splitlines() if ":" in line]
     if keys != ["name", "description"]:
-        errors.append(f"SKILL.md frontmatter keys must be name, description; got {keys}")
-    if not re.search(r"^name:\s*sv-gtm\s*$", frontmatter, re.M):
-        errors.append("SKILL.md name must be sv-gtm")
+        errors.append(f"{skill_path.relative_to(ROOT)} frontmatter keys must be name, description; got {keys}")
+    if not re.search(rf"^name:\s*{re.escape(skill_name)}\s*$", frontmatter, re.M):
+        errors.append(f"{skill_path.relative_to(ROOT)} name must be {skill_name}")
 
 
 def main() -> int:
@@ -68,8 +75,9 @@ def main() -> int:
         if not path.is_file():
             errors.append(f"missing required file: {path.relative_to(ROOT)}")
 
-    if SKILL.is_file():
-        validate_skill_frontmatter(errors)
+    for skill_name, skill_path in SKILLS.items():
+        if skill_path.is_file():
+            validate_skill_frontmatter(skill_name, skill_path, errors)
 
     for path in tracked_files():
         if path.suffix.lower() not in TEXT_SUFFIXES or not path.is_file():

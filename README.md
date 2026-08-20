@@ -1,4 +1,4 @@
-# SV-GTM v2.1 — AI 产品商业化经营系统
+# SV-GTM v2.2 — AI 产品商业化经营系统
 
 **让 AI 先判断「值不值得做、能不能赚钱」，再回答「怎么上市」。**
 
@@ -23,6 +23,21 @@
 
 **→ [查看完整同题对比](examples/gtm-prompt-vs-sv-gtm.md) · [挑战其中一个假设](https://github.com/severnhxw/sv-gtm-skill/issues/new?template=challenge_assumption.yml)**
 
+### v2.2：财务同学可以直接用的 Business Case Agent
+
+现在仓库同时提供两个可独立安装的 Skill：
+
+| Skill | 适用任务 | 核心交付 |
+|---|---|---|
+| [`sv-gtm`](sv-gtm/) | 完整新品商业化 | 市场、需求、品牌、产品、营销、经营测算、上市与复盘 |
+| [`sv-gtm-business-case`](sv-gtm-business-case/) | 深度经营财务建模 | 收入桥、管理损益、单台/渠道经济、CAC/BOM/价格红线、回本、资金与决策卡 |
+
+Business Case Skill 内含一份公式驱动的 17 Sheet Excel 模板。输入集中、公式可追溯、校验独立可见；示例假设未获人工确认时，模型会自动显示 `WARNING / Hold`，不会伪造通过。
+
+![SV-GTM Business Case 管理损益与决策卡](assets/business-case-management-pnl.png)
+
+**→ [下载 Excel 模板](sv-gtm-business-case/assets/sv-gtm-business-case-template.xlsx)**
+
 ```text
 $skill-installer install https://github.com/severnhxw/sv-gtm-skill/tree/main/sv-gtm
 ```
@@ -31,7 +46,7 @@ $skill-installer install https://github.com/severnhxw/sv-gtm-skill/tree/main/sv-
 
 SV-GTM 不是一个“帮你写上市方案”或“生成几条营销建议”的 Prompt。
 
-它是一套面向新品商业化的端到端 Agent Skill：保留市场研究、消费者洞察、竞争分析、内部诊断、产品定义、Business Case、定价、渠道、供应、五点三包和经营复盘，并在 v2.1 增加消费者心理、品牌、内容和增长链。
+它是一套面向新品商业化的端到端 Agent Skill：保留市场研究、消费者洞察、竞争分析、内部诊断、产品定义、Business Case、定价、渠道、供应、五点三包和经营复盘；v2.2 进一步把 Business Case 拆成可独立安装的经营财务智能体与可直接使用的 Excel 模型。
 
 三条主链协同经营：**市场机会链**判断做什么，**营销增长链**解释消费者为何关注、相信和购买，**商业经营链**验证产品与增长是否赚钱。
 
@@ -92,6 +107,22 @@ mkdir -p ~/.codex/skills
 cp -R sv-gtm-skill/sv-gtm ~/.codex/skills/sv-gtm
 ```
 
+只安装经营财务智能体：
+
+```text
+$skill-installer install https://github.com/severnhxw/sv-gtm-skill/tree/main/sv-gtm-business-case
+```
+
+调用示例：
+
+```text
+使用 $sv-gtm-business-case 为这个新品建立12个月经营模型。
+请区分GMV、GSV和收入，计算店铺利润与BU可控利润，
+输出Target CAC、Break-even CAC、Floor ASP、Maximum BOM、
+回本销量、资金占用、敏感性排序和最终Decision Card。
+所有缺失数字必须标记为假设，并列出MODEL WARNING。
+```
+
 完整效果见[便携咖啡机合成案例](examples/portable-espresso-maker.md)。案例只用于展示框架，所有数字均为合成假设。
 
 ### 三条主链与十层工作流
@@ -140,7 +171,7 @@ sv-gtm-skill/
 ├── examples/
 ├── assets/
 ├── scripts/
-└── sv-gtm/
+├── sv-gtm/
     ├── SKILL.md
     ├── agents/openai.yaml
     └── references/
@@ -151,6 +182,15 @@ sv-gtm-skill/
         ├── agent-routing.md
         ├── schemas.md
         └── report-template.md
+└── sv-gtm-business-case/
+    ├── SKILL.md
+    ├── agents/openai.yaml
+    ├── assets/sv-gtm-business-case-template.xlsx
+    └── references/
+        ├── input-schema.json
+        ├── output-schema.json
+        ├── model-calculations.md
+        └── validation-and-decisions.md
 ```
 
 ### 隐私与公开版本
@@ -163,7 +203,7 @@ sv-gtm-skill/
 
 SV-GTM is not another prompt that produces a polished launch plan or generic marketing ideas.
 
-It is an end-to-end Agent Skill for product commercialization. v2.1 connects three operating chains: market opportunity, marketing growth, and commercial economics. Consumer tension becomes brand promise, content, demand creation, conversion, advocacy, and finally profit-tested growth.
+It is an end-to-end Agent Skill for product commercialization. v2.2 also ships a standalone Business Case Agent and a formula-driven 17-sheet Excel model for commercial finance work.
 
 > **SV-GTM makes an AI agent calculate the business before recommending the launch.**
 
@@ -196,6 +236,12 @@ Map purchase triggers, define the brand position and content territories,
 design profitable growth, then build the forecast, unit economics,
 break-even analysis, launch gates, and a gated decision.
 Label every unsupported number as an assumption.
+```
+
+Install only the finance-focused Skill:
+
+```text
+$skill-installer install https://github.com/severnhxw/sv-gtm-skill/tree/main/sv-gtm-business-case
 ```
 
 See the [side-by-side comparison](examples/gtm-prompt-vs-sv-gtm.md) or the full [synthetic demo](examples/portable-espresso-maker.md).

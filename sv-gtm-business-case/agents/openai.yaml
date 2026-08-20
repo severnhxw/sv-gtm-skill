@@ -1,0 +1,4 @@
+interface:
+  display_name: "SV-GTM Business Case"
+  short_description: "经营财务建模：销量、价格、利润、CAC、回本、现金与决策门禁"
+  default_prompt: "Use $sv-gtm-business-case to build an auditable operating finance model and decision card for this product."

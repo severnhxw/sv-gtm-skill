@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SV-GTM Business Case Output",
+  "type": "object",
+  "required": ["measurement_basis", "assumptions", "management_pnl", "decision_card", "model_checks"],
+  "properties": {
+    "executive_summary": {"type": "array", "items": {"type": "string"}},
+    "measurement_basis": {"type": "object"},
+    "assumptions": {"type": "array", "items": {"type": "object"}},
+    "sales_forecast": {"type": "array", "items": {"type": "object"}},
+    "price_revenue_waterfall": {"type": "array", "items": {"type": "object"}},
+    "management_pnl": {"type": "array", "items": {"type": "object"}},
+    "unit_economics": {"type": "array", "items": {"type": "object"}},
+    "channel_economics": {"type": "array", "items": {"type": "object"}},
+    "cac": {
+      "type": "object",
+      "properties": {
+        "denominator": {"type": "string"},
+        "current": {"type": ["number", "null"]},
+        "target": {"type": ["number", "null"]},
+        "break_even": {"type": ["number", "null"]},
+        "safety_margin": {"type": ["number", "null"]}
+      }
+    },
+    "sensitivity": {"type": "array", "items": {"type": "object"}},
+    "break_even": {"type": "object"},
+    "working_capital": {"type": "object"},
+    "variance_bridge": {"type": "object"},
+    "model_checks": {"type": "array", "items": {"type": "object"}},
+    "decision_card": {
+      "type": "object",
+      "required": ["decision", "conditions", "failure_boundaries", "human_gates"],
+      "properties": {
+        "decision": {"enum": ["Go", "Conditional Go", "Rework", "Hold", "No-Go"]},
+        "annual_volume_threshold": {"type": ["number", "null"]},
+        "floor_asp": {"type": ["number", "null"]},
+        "maximum_bom": {"type": ["number", "null"]},
+        "target_cac": {"type": ["number", "null"]},
+        "break_even_cac": {"type": ["number", "null"]},
+        "minimum_store_profit_rate": {"type": ["number", "null"]},
+        "minimum_bu_profit_rate": {"type": ["number", "null"]},
+        "break_even_units": {"type": ["number", "null"]},
+        "break_even_month": {"type": ["number", "null"]},
+        "conditions": {"type": "array", "items": {"type": "string"}},
+        "failure_boundaries": {"type": "array", "items": {"type": "string"}},
+        "human_gates": {"type": "array", "items": {"type": "string"}}
+      }
+    }
+  }
+}

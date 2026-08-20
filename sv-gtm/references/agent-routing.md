@@ -1,4 +1,4 @@
-# Multi-Agent Routing｜v2.1 多Agent路由规则
+# Multi-Agent Routing｜v2.2 多Agent路由规则
 
 ## 1. 默认架构
 SV-GTM Orchestrator

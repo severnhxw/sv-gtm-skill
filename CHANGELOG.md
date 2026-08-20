@@ -2,11 +2,19 @@
 
 All notable changes to SV-GTM are documented here.
 
-## [Unreleased]
+## [2.2.0] - 2026-08-20
+
+### Added
+
+- A standalone `sv-gtm-business-case` Skill for operating-finance modeling and decision gates.
+- Machine-readable input and output JSON Schemas covering project, scenarios, volume, pricing, revenue, cost, marketing, channel, BU expense, working capital, data quality, warnings, thresholds, sensitivity, and decisions.
+- A formula-driven 17-sheet Excel model for assumptions, volume, price waterfall, revenue, COGS, fulfillment, marketing, store OPEX, BU expense, management P&L, unit economics, CAC and pricing, working capital, sensitivity, variance, and checks.
+- Explicit model validation, `MODEL WARNING`, Human Gate, and targeted rework rules.
 
 ### Changed
 
 - Reworked the repository first screen around the complete GTM system, business economics, 17-role architecture, and a three-minute path to value.
+- Upgraded the core SV-GTM Business Case gate from a compact method note to a full operating-finance interface that calculates through Store Profit and BU Controllable Profit.
 
 ### Documentation
 
@@ -45,5 +53,6 @@ All notable changes to SV-GTM are documented here.
 - Bilingual project documentation and a privacy-safe synthetic demo.
 - Community health files, contribution templates, validation workflow, and public roadmap.
 
+[2.2.0]: https://github.com/severnhxw/sv-gtm-skill/releases/tag/v2.2.0
 [2.1.0]: https://github.com/severnhxw/sv-gtm-skill/releases/tag/v2.1.0
 [1.0.0]: https://github.com/severnhxw/sv-gtm-skill/releases/tag/v1.0.0

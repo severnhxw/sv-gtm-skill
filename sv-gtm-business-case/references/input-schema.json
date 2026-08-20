@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SV-GTM Business Case Input",
+  "type": "object",
+  "required": ["project", "measurement_basis", "scenarios"],
+  "$defs": {
+    "datum": {
+      "type": "object",
+      "required": ["value", "status", "confidence"],
+      "properties": {
+        "value": {"type": ["number", "string", "null"]},
+        "unit": {"type": "string"},
+        "source": {"type": "string"},
+        "status": {"enum": ["actual", "budget", "forecast", "estimate", "assumption", "theoretical"]},
+        "owner": {"type": "string"},
+        "updated_at": {"type": "string"},
+        "confidence": {"enum": ["A", "B", "C", "D"]}
+      },
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "project": {
+      "type": "object",
+      "required": ["project_name", "category", "market", "currency", "tax_rate"],
+      "properties": {
+        "project_name": {"type": "string"},
+        "category": {"type": "string"},
+        "product_series": {"type": "string"},
+        "sku": {"type": "string"},
+        "launch_date": {"type": "string"},
+        "market": {"type": "string"},
+        "currency": {"type": "string"},
+        "tax_rate": {"$ref": "#/$defs/datum"}
+      }
+    },
+    "measurement_basis": {
+      "type": "object",
+      "properties": {
+        "period_basis": {"type": "string"},
+        "product_scope": {"type": "string"},
+        "channel_scope": {"type": "string"},
+        "volume_basis": {"type": "string"},
+        "sales_basis": {"type": "string"},
+        "tax_basis": {"type": "string"},
+        "cost_basis": {"type": "string"},
+        "profit_basis": {"type": "string"},
+        "pnl_version": {"enum": ["flash", "closed", "budget", "forecast"]}
+      }
+    },
+    "volume": {
+      "type": "object",
+      "properties": {
+        "orders": {"$ref": "#/$defs/datum"},
+        "pre_ship_cancel_qty": {"$ref": "#/$defs/datum"},
+        "shipped_qty": {"$ref": "#/$defs/datum"},
+        "post_ship_return_qty": {"$ref": "#/$defs/datum"},
+        "net_sold_qty": {"$ref": "#/$defs/datum"},
+        "benchmark_sku": {"type": "string"},
+        "benchmark_monthly_sales": {"$ref": "#/$defs/datum"},
+        "market_share_target": {"$ref": "#/$defs/datum"}
+      }
+    },
+    "forecast": {
+      "type": "object",
+      "properties": {
+        "steady_state_monthly_units": {"$ref": "#/$defs/datum"},
+        "brand_factor": {"$ref": "#/$defs/datum"},
+        "product_factor": {"$ref": "#/$defs/datum"},
+        "channel_factor": {"$ref": "#/$defs/datum"},
+        "price_factor": {"$ref": "#/$defs/datum"},
+        "seasonality": {"type": "object"},
+        "launch_factor": {"type": "object"},
+        "promotion_factor": {"type": "object"}
+      }
+    },
+    "scenarios": {
+      "type": "object",
+      "required": ["conservative", "base", "stretch"],
+      "properties": {
+        "conservative": {"type": "object"},
+        "base": {"type": "object"},
+        "stretch": {"type": "object"}
+      }
+    },
+    "price": {
+      "type": "object",
+      "properties": {
+        "msrp": {"$ref": "#/$defs/datum"},
+        "list_price": {"$ref": "#/$defs/datum"},
+        "consumer_paid_price": {"$ref": "#/$defs/datum"},
+        "gsv_asp": {"$ref": "#/$defs/datum"},
+        "company_received_asp": {"$ref": "#/$defs/datum"},
+        "net_revenue_asp": {"$ref": "#/$defs/datum"}
+      }
+    },
+    "discounts": {
+      "type": "object",
+      "properties": {
+        "contract_discount": {"$ref": "#/$defs/datum"},
+        "rebate": {"$ref": "#/$defs/datum"},
+        "brand_subsidy": {"$ref": "#/$defs/datum"},
+        "coupon": {"$ref": "#/$defs/datum"},
+        "red_packet": {"$ref": "#/$defs/datum"},
+        "promotion_discount": {"$ref": "#/$defs/datum"}
+      }
+    },
+    "sales": {"type": "object"},
+    "cogs": {"type": "object"},
+    "fulfillment": {"type": "object"},
+    "brand_content": {"type": "object"},
+    "performance_marketing": {"type": "object"},
+    "performance_metrics": {"type": "object"},
+    "online_marketing": {"type": "object"},
+    "offline_marketing": {"type": "object"},
+    "experience_store": {"type": "object"},
+    "store_operations": {"type": "object"},
+    "marketing_role": {
+      "type": "object",
+      "properties": {
+        "demand_creation": {"$ref": "#/$defs/datum"},
+        "demand_capture": {"$ref": "#/$defs/datum"},
+        "mixed": {"$ref": "#/$defs/datum"}
+      }
+    },
+    "bu_controllable_expense": {"type": "object"},
+    "working_capital": {
+      "type": "object",
+      "properties": {
+        "initial_order_qty": {"$ref": "#/$defs/datum"},
+        "purchase_payment_days": {"$ref": "#/$defs/datum"},
+        "inventory_days": {"$ref": "#/$defs/datum"},
+        "receivable_days": {"$ref": "#/$defs/datum"},
+        "payable_days": {"$ref": "#/$defs/datum"},
+        "safety_stock_days": {"$ref": "#/$defs/datum"}
+      }
+    },
+    "fixed_investment": {"type": "object"}
+  },
+  "additionalProperties": true
+}

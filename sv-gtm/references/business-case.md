@@ -1,106 +1,56 @@
-# Business Case｜算生意模型
+# Business Case｜经营财务门禁
 
-## 1. 目标
-回答四个问题：
-1. 能卖多少？
-2. 每卖一台赚多少？
-3. 投入多久能回本？
-4. 这门生意值得不值得做？
+## 1. 先定义口径
 
-## 2. Benchmark销量基线
-优先选择3-5个具体竞品SKU，记录平台、ASP、月销、月销额、核心配置、渠道角色。
+开始计算前确认时间、SKU、渠道、销量、GMV、GSV、收入、税、成本、费用、利润和Actual / Budget / Forecast口径。业务与财务口径不一致时双轨展示，禁止混算。
 
-新品稳态销量可按逻辑拆解：
-Benchmark销量 × 市场机会系数 × 产品竞争力系数 × 品牌系数 × 渠道覆盖系数。
-不要假装该公式是精确科学模型；必须解释系数来源与假设。
+数据必须标记Actual、Budget、Forecast、Estimate、Assumption或Theoretical，并附来源与A–D可信度。D级假设不得单独支撑Go。
 
-## 3. 12个月销量推演
-月销量 = 稳态月销量 × 上市爬坡因子 × 季节因子 × 大促因子 × 渠道因子。
+## 2. 固定经营链
 
-默认三情景：Bear / Base / Bull。
-如用户给定因子（如首月1.3、双11 1.8、淡季0.8），严格采用并标记【理论推演】。
+```text
+销量 → 价格 → GMV / GSV → Revenue → COGS → Product GP
+→ Fulfillment → Net GP → A&P / Store OPEX → Store Profit
+→ BU Controllable Expense → BU Controllable Profit
+→ Break-even / Cash / Capital Efficiency → Decision
+```
 
-输出至少包含：上市月序、自然月份、季节因子、活动因子、三情景销量、ASP、GMV。
+GMV不是收入，产品毛利不是最终利润。必须同时输出Total P&L、Unit Economics、金额和费率；费率必须明确分母。
 
-## 4. 单位经济模型
-按以下顺序拆解：
+## 3. 核心模型
 
-Gross GMV
-- 优惠/券/补贴
-- 退款
-= 实收销售额
+- **销量桥**：订单－发货前取消＝发货；发货－发货后退货＝退后净销量。
+- **收入桥**：MSRP金额－合同折扣－返利－品牌补贴－券/红包－退款－税＝最终确认收入。桥不平时输出 `MODEL WARNING: Revenue Bridge Not Closed`。
+- **管理损益**：至少算到Store Profit和BU Controllable Profit。
+- **三情景**：Conservative / Base / Stretch，至少联动销量、ASP、CAC、退货率、BOM和营销费率。
+- **渠道经济**：同一SKU按渠道分别计算ASP、平台费、投流、达人、退货、物流、补贴和利润，明确规模、利润、心智与控量渠道。
+- **倒推红线**：从目标ASP与目标BU利润倒推Target CAC、Break-even CAC、Floor ASP和Maximum Allowable BOM。
+- **回本**：同时计算单台经营贡献为零的Operating Break-even，以及覆盖研发、模具、认证、首发内容和渠道投入的Project Break-even。
+- **库存资金**：计算DOH、库存周转、资金占用与Cash Conversion Cycle；会计利润为正不代表现金安全。
+- **敏感性**：至少测试ASP -5%/-10%、Volume -20%/-30%、BOM +5%/+10%、CAC +20%/+30%、退货率 +3/+5pct、平台费 +2pct、物流 +10%/+20%，并按BU利润影响排序。
+- **上市后偏差**：Actual vs Budget必须拆成Volume / Price / Mix / Cost / Marketing / Return / Fulfillment Effect。
 
-实收销售额
-- BOM
-- 制造
-- 包材
-= 产品毛利
+## 4. 最低输出
 
-产品毛利
-- 平台扣点
-- 渠道费用
-- 仓储
-- 正向物流
-- 逆向物流
-- 售后
-- 达人佣金
-- 广告投放
-- 内容营销
-= 贡献利润
+1. Executive Summary
+2. Measurement Basis
+3. Key Assumptions
+4. 12个月Sales Forecast
+5. Price & Revenue Waterfall
+6. Management P&L
+7. Unit Economics
+8. Channel Economics
+9. Sensitivity & Break-even
+10. Business Decision Card
 
-贡献利润
-- 研发分摊
-- 团队费用
-- 固定成本分摊
-= 产品经营利润
+Decision Card必须给出：Go / Conditional Go / Rework / Hold / No-Go、年销量门槛、Floor ASP、Maximum BOM、Target CAC、Break-even CAC、最低Store Profit%、最低BU Profit%、Break-even Units与Month。
 
-必须区分：毛利率、贡献利润率、经营利润率。
+## 5. 校验与返工
 
-## 5. Break-even
-盈亏平衡销量 = 固定投入 / 单台贡献利润。
+输出前检查销量桥、收入桥、税、折扣/补贴/退款重复、成本与净销量、赠品、物流、平台费、达人佣金、广告、售后、分摊、状态混用、渠道/SKU加总和P&L闭环。
 
-固定投入至少检查：研发、模具、认证、ID、首发营销、样机、内容、PR、渠道资源。
+任何关键检查失败时先输出 `MODEL WARNING`，说明位置、影响、责任人和修复动作，不得给无条件Go。返工只退回对应模块：销量问题回Market/Channel，BOM问题回Product/Supply，CAC问题回Growth，价格问题回Pricing，收入桥问题回Finance/Channel。
 
-输出：
-- 单台贡献利润
-- 固定投入
-- Break-even销量
-- 预计回本月
-- 最差情景是否仍可承受
+## 6. 专业Skill
 
-## 6. 倒着定义产品
-优先顺序：
-目标ASP -> 目标贡献利润率 -> 最大可承受CAC -> 最大渠道成本 -> 最大退货/售后损失 -> 倒推允许BOM -> 再定义规格。
-
-如果BOM、配置或价格无法满足经营目标，必须回退到Product Strategy Agent做规格/价值/价格重构。
-
-## 7. 渠道经济
-同一SKU按渠道独立测算：
-渠道、角色、ASP、平台扣点、投流、达人、退货、物流、补贴、贡献利润率。
-
-明确：
-- 哪个渠道负责规模
-- 哪个渠道负责利润
-- 哪个渠道负责心智
-- 哪个渠道负责种草
-- 哪个渠道不宜扩量
-
-## 8. 敏感性
-至少测试：
-- ASP -5% / -10%
-- 销量 -20%
-- CAC +20%
-- 退货率 +2pp
-- BOM +5%
-- 物流 +10%
-
-识别最敏感变量，给风险控制动作。
-
-## 9. Business Gate
-输出：Go / Conditional Go / Rework / Hold / No-Go。
-必须写清：
-- 结论
-- 关键假设
-- 触发条件
-- 失败边界
-- 下一步动作
+如已安装 `$sv-gtm-business-case`，优先由它完成深度经营财务模型、Excel与Decision Card，再由SV-GTM Orchestrator汇总到总报告。
