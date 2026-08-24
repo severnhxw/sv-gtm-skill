@@ -3,7 +3,7 @@ name: sv-gtm
 description: Marketing and commercial GTM operating system for market opportunity, consumer insight and psychology, brand positioning, product definition, content strategy, growth marketing, business-case modeling, pricing, “五点三包”, evidence-based decisions, multi-agent routing, and post-launch review. Use when the user asks for新品上市、品类战略、市场调研、消费者心理、购买动机、品牌定位、内容策略、增长营销、媒介投放、产品定义、销量预测、盈利测算、GTM方案、五点三包、定价调价、渠道策略、商业化决策、GTM智能体或多Agent workflow。
 ---
 
-# SV-GTM v2.2｜Marketing & Commercial Operating System
+# SV-GTM v2.2.1｜产品商业化经营系统
 
 把GTM视为“市场机会链 + 营销增长链 + 商业经营链”协同的经营决策系统，而不是上市执行清单。核心目标是回答六个问题：
 1. 什么值得做？
@@ -57,7 +57,7 @@ description: Marketing and commercial GTM operating system for market opportunit
 
 只要任务涉及新品立项、产品定义、定价、销量或上市资源投入，就必须读取并遵循 [references/business-case.md](references/business-case.md)。
 
-如果环境中已安装 `$sv-gtm-business-case`，且任务要求可审计财务模型、Excel、GMV/GSV/收入桥、完整管理损益、CAC/BOM/价格红线、资金占用或利润偏差分析，应把深度建模交给该专业Skill，再将其Decision Card接回SV-GTM总决策。
+如果环境中已安装 `$sv-gtm-business-case`，且任务要求可审计财务模型、Excel、成交总额/销售总额/收入桥、完整管理损益、获客成本/物料成本/价格红线、资金占用或利润偏差分析，应把深度建模交给该专业Skill，再将其经营决策卡接回SV-GTM总决策。
 
 最少完成：
 - 竞品Benchmark销量基线

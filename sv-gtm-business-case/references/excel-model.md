@@ -1,12 +1,31 @@
-# Excel Model｜工作簿结构
+# 中文Excel模型｜工作簿结构
 
-模板包含README、Assumption、Volume Forecast、Price Waterfall、Revenue、COGS、Fulfillment、Marketing、Store OPEX、BU Expense、Management P&L、Unit Economics、CAC & Pricing、Working Capital、Sensitivity、Variance、Checks。
+默认模板包含17张中文工作表：
+
+1. 使用说明
+2. 假设输入
+3. 销量预测
+4. 价格瀑布
+5. 收入
+6. 产品成本
+7. 履约成本
+8. 营销费用
+9. 店铺费用
+10. BU可控费用
+11. 管理损益
+12. 单台经济
+13. 获客与定价
+14. 营运资金
+15. 敏感性
+16. 利润偏差
+17. 模型校验
 
 ## 维护规则
 
-- 蓝字/浅黄底为可编辑输入；黑字为公式；绿字为同工作簿跨表引用。
-- 关键假设只放Assumption；计算区不得埋硬编码。
-- 月度模型保持同一时间轴；Actual/Budget/Forecast用状态列和视觉边界区分。
+- 蓝字/浅黄底为可编辑输入；黑字为公式；绿字为工作簿内跨表引用。
+- 关键假设只放“假设输入”；计算区不得埋入硬编码。
+- 月度模型保持同一时间轴；实际值、预算值、预测值使用状态列和视觉边界区分。
 - 所有金额使用统一币种与含税口径。
-- 新增SKU/渠道时复制完整行组，并验证SKU、渠道和总盘汇总。
-- 每次修改后检查Checks、Revenue Bridge、P&L、单台×销量与回本。
+- 新增SKU或渠道时复制完整行组，并验证SKU、渠道和总盘汇总。
+- 每次修改后检查“模型校验”、收入桥、管理损益、单台×销量和回本结果。
+- 工作表名称与公式引用已经中文化；新增跨表公式时仍使用单引号包裹工作表名，例如 `='假设输入'!B10`。

@@ -1,9 +1,20 @@
-# Standard Output｜标准输出
+# 标准输出
 
-正式任务默认输出：Executive Summary、Measurement Basis、Key Assumptions、12个月Sales Forecast、Price & Revenue Waterfall、Management P&L、Unit Economics、Channel Economics、Sensitivity & Break-even、Business Decision。
+正式任务默认输出以下十部分：
 
-## Decision Card
+1. 经营结论摘要
+2. 测算口径
+3. 核心假设
+4. 12个月销量预测
+5. 价格与收入瀑布
+6. 管理损益
+7. 单台经济
+8. 渠道经济
+9. 敏感性与回本分析
+10. 经营决策
 
-必须包含Decision、Annual Volume Threshold、Floor ASP、Maximum BOM、Current/Target/Break-even CAC、Minimum Store Profit%、Minimum BU Profit%、Break-even Units/Month、Scale Conditions、Failure Boundaries和Human Gates。
+## 经营决策卡
 
-所有建议必须转换为数值阈值、观察窗口和动作。不得只写“控制费用、提升ROI、优化成本”。
+必须包含：决策状态、年销量门槛、最低安全均价、最高允许物料成本、当前/目标/盈亏平衡获客成本、最低店铺利润率、最低BU可控利润率、项目回本销量、预计回本月份、放量条件、失败边界和人工审批项。
+
+所有建议必须转换为数值阈值、观察窗口和动作。不得只写“控制费用、提升投入产出比、优化成本”。

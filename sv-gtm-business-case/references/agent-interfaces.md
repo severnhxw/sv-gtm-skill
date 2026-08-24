@@ -1,16 +1,16 @@
-# Agent Interfaces｜协作接口
+# 智能体协作接口
 
-| Agent | 输入Business Case | Business Case返回 |
+| 协作智能体 | 提供给经营财务 | 经营财务返回 |
 |---|---|---|
-| Market Intelligence | 市场规模、销量、ASP、增长、季节性 | 可承受份额、销量门槛、数据缺口 |
-| Competition | Benchmark SKU、价格、促销、市占 | Benchmark销量/价格边界、利润反推问题 |
-| Product Strategy | BOM、规格、配件、产品组合 | Maximum BOM、成本红线、组合与配置返工 |
-| Pricing | 价格架构、促销机制 | Full/Promo/Floor ASP、价格弹性与调价边界 |
-| Consumer/Brand | 支付意愿、承诺、目标人群 | 利润可承受的价值/价格边界与验证条件 |
-| Content/Growth | CAC、媒介费、A&P、CVR、自然流量、投放计划 | Target/Break-even CAC、A&P上限、Scale/Stop条件 |
-| Channel | 扣点、佣金、退货、物流、补贴、渠道价格 | Channel Profitability、放量/控量/退出建议 |
-| Supply & Inventory | MOQ、Lead Time、库存、付款条件 | Cash Occupied、DOH、CCC、首单与补货边界 |
-| Timeline | 研发、量产、发货、上市节点 | 各节点Business Gate与必备财务证据 |
-| Post-launch Review | Actual、Closed P&L、经营指标 | Actual vs Budget偏差桥与Scale/Optimize/Hold/Exit |
+| 市场情报 | 市场规模、销量、平均售价、增长、季节性 | 可承受份额、销量门槛、数据缺口 |
+| 竞争分析 | 对标SKU、价格、促销、市场份额 | 对标销量/价格边界、利润反推问题 |
+| 产品策略 | 物料成本、规格、配件、产品组合 | 最高允许物料成本、成本红线、组合与配置返工 |
+| 定价 | 价格架构、促销机制 | 日常价、活动价、最低安全均价、价格弹性与调价边界 |
+| 消费者/品牌 | 支付意愿、品牌承诺、目标人群 | 利润可承受的价值/价格边界与验证条件 |
+| 内容/增长 | 获客成本、媒介费、营销投入、转化率、自然流量、投放计划 | 目标/盈亏平衡获客成本、营销预算上限、放量/停止条件 |
+| 渠道 | 扣点、佣金、退货、物流、补贴、渠道价格 | 渠道利润、放量/控量/退出建议 |
+| 供应与库存 | 最小起订量、交期、库存、付款条件 | 资金占用、库存持有天数、现金转换周期、首单与补货边界 |
+| 时间计划 | 研发、量产、发货、上市节点 | 各节点商业门禁与必备财务证据 |
+| 上市后复盘 | 实际值、月结损益、经营指标 | 实际值对比预算值偏差桥与放量/优化/暂停/退出建议 |
 
-Business Case必须前置参与产品、定价、营销与渠道设计；上线后用真实数据替换Assumption/Forecast，并保留原预算版本用于偏差复盘。
+经营财务必须前置参与产品、定价、营销与渠道设计；上线后用真实数据替换假设和预测，并保留原预算版本用于偏差复盘。

@@ -1,6 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "SV-GTM Business Case Output",
+  "title": "SV-GTM 经营财务输出",
+  "description": "经营财务报告、模型检查与经营决策卡的机器可读输出结构。字段中文含义见 schema-field-glossary-zh-CN.md。",
   "type": "object",
   "required": ["measurement_basis", "assumptions", "management_pnl", "decision_card", "model_checks"],
   "properties": {

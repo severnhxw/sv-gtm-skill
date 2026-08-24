@@ -1,4 +1,4 @@
-# SV-GTM v2.2 — AI 产品商业化经营系统
+# SV-GTM v2.2.1 — AI 产品商业化经营系统
 
 **让 AI 先判断「值不值得做、能不能赚钱」，再回答「怎么上市」。**
 
@@ -23,7 +23,7 @@
 
 **→ [查看完整同题对比](examples/gtm-prompt-vs-sv-gtm.md) · [挑战其中一个假设](https://github.com/severnhxw/sv-gtm-skill/issues/new?template=challenge_assumption.yml)**
 
-### v2.2：财务同学可以直接用的 Business Case Agent
+### v2.2.1：中文优先的经营财务智能体
 
 现在仓库同时提供两个可独立安装的 Skill：
 
@@ -32,7 +32,7 @@
 | [`sv-gtm`](sv-gtm/) | 完整新品商业化 | 市场、需求、品牌、产品、营销、经营测算、上市与复盘 |
 | [`sv-gtm-business-case`](sv-gtm-business-case/) | 深度经营财务建模 | 收入桥、管理损益、单台/渠道经济、CAC/BOM/价格红线、回本、资金与决策卡 |
 
-Business Case Skill 内含一份公式驱动的 17 Sheet Excel 模板。输入集中、公式可追溯、校验独立可见；示例假设未获人工确认时，模型会自动显示 `WARNING / Hold`，不会伪造通过。
+经营财务 Skill 内含一份公式驱动的17张工作表中文 Excel 模板。工作表名称、输入字段、利润科目、公式说明、校验状态和操作指引全部中文化；GMV、GSV、CAC、BOM等缩写仅作为行业对照保留。输入集中、公式可追溯、校验独立可见；示例假设未获人工确认时，模型会自动显示“警告/暂停”，不会伪造通过。
 
 ![SV-GTM Business Case 管理损益与决策卡](assets/business-case-management-pnl.png)
 
@@ -46,7 +46,7 @@ $skill-installer install https://github.com/severnhxw/sv-gtm-skill/tree/main/sv-
 
 SV-GTM 不是一个“帮你写上市方案”或“生成几条营销建议”的 Prompt。
 
-它是一套面向新品商业化的端到端 Agent Skill：保留市场研究、消费者洞察、竞争分析、内部诊断、产品定义、Business Case、定价、渠道、供应、五点三包和经营复盘；v2.2 进一步把 Business Case 拆成可独立安装的经营财务智能体与可直接使用的 Excel 模型。
+它是一套面向新品商业化的端到端 Agent Skill：保留市场研究、消费者洞察、竞争分析、内部诊断、产品定义、经营财务、定价、渠道、供应、五点三包和经营复盘；v2.2.1 把独立经营财务智能体与 Excel 模型升级为中文优先版本。
 
 三条主链协同经营：**市场机会链**判断做什么，**营销增长链**解释消费者为何关注、相信和购买，**商业经营链**验证产品与增长是否赚钱。
 
@@ -203,7 +203,7 @@ sv-gtm-skill/
 
 SV-GTM is not another prompt that produces a polished launch plan or generic marketing ideas.
 
-It is an end-to-end Agent Skill for product commercialization. v2.2 also ships a standalone Business Case Agent and a formula-driven 17-sheet Excel model for commercial finance work.
+It is an end-to-end Agent Skill for product commercialization. v2.2.1 ships a Chinese-first standalone Business Case Agent and a formula-driven 17-sheet Chinese Excel model for commercial finance work.
 
 > **SV-GTM makes an AI agent calculate the business before recommending the launch.**
 

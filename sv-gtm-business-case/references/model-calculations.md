@@ -1,87 +1,84 @@
-# Model Calculations｜计算顺序与公式
+# 计算顺序与公式
 
 ## 销量桥与预测
 
 ```text
-Net Sold Qty = Orders - Pre-ship Cancel Qty - Post-ship Return Qty
-Monthly Units = Steady-state Units × Brand × Product × Channel × Price × Season × Launch × Promotion
+退后净销量 = 订单量 - 发货前取消量 - 发货后退货量
+月销量 = 稳态月销量 × 品牌系数 × 产品系数 × 渠道系数 × 价格系数 × 季节系数 × 上市爬坡系数 × 促销系数
 ```
 
-如公司系统把退货、换货或跨期退款另行处理，以正式口径为准，并在Checks建立桥接。三情景至少调整销量、ASP、CAC、退货率、BOM和营销费率。
+如公司系统把退货、换货或跨期退款另行处理，以正式口径为准，并在“模型校验”建立桥接。保守、基准、进取三种情景至少联动销量、平均售价、获客成本、退货率、物料成本和营销费用率。
 
 ## 价格与收入桥
 
 ```text
-MSRP Amount
-- Contract Discount - Rebate - Brand Subsidy - Coupon/Promotion
-= Consumer Paid Amount
-- Refund
-= GSV
-- VAT / Revenue Deductions
-= Operating Revenue
-+ Accessory / Other Revenue
-= Final Recognized Revenue
+建议零售价金额
+- 合同折扣 - 返利 - 品牌补贴 - 优惠券/促销
+= 消费者实付金额
+- 退款
+= 销售总额（GSV）
+- 增值税/收入扣减
+= 营业收入
++ 配件收入/其他收入
+= 最终确认收入
 ```
 
-桥不平时输出 `MODEL WARNING: Revenue Bridge Not Closed`。
+桥不平时输出“模型警告：收入桥未闭合”。
 
 ## 利润瀑布
 
 ```text
-Product Gross Profit = Revenue - Direct Product Cost
-Net Gross Profit = Product Gross Profit - Fulfillment
-Store Profit = Net Gross Profit - Direct A&P - Store Operating Expense
-BU Controllable Profit = Store Profit - BU Controllable Expense
+产品毛利 = 收入 - 产品直接成本
+净毛利 = 产品毛利 - 履约成本
+店铺利润 = 净毛利 - 直接营销投入 - 店铺运营费用
+BU可控利润 = 店铺利润 - BU可控费用
 ```
 
-每一层同时输出Total、%Revenue和Per Net Sold Unit。费率必须在标题或脚注写明分母。
+每一层同时输出总额、占收入比例和单台金额。费率必须在标题或脚注明确分母。
 
-## Unit Economics
+## 单台经济
 
-按SKU × Channel计算：Net Revenue/Unit - Main Product Cost - Accessory/Gift - Fulfillment - Platform - Marketing/CAC - After-sales = Store Profit/Unit；再扣BU可控费用/Unit得到BU Profit/Unit。
+按“SKU × 渠道”计算：
 
-## CAC
+```text
+单台净收入
+- 主品成本 - 配件/赠品 - 履约 - 平台与店铺费用 - 营销/获客 - 售后
+= 单台店铺利润
+- 单台BU可控费用
+= 单台BU可控利润
+```
+
+## 获客成本
 
 必须明确分母是订单、用户还是净成交用户。
 
 ```text
-Current CAC = Performance Spend / Selected Acquisition Denominator
-Break-even CAC = Pre-ad Contribution / Acquired Customer
-Target CAC = Pre-ad Contribution - Required Target Profit
-Safety Margin = Target CAC - Current CAC
+当前获客成本 = 效果广告费 / 选定获客分母
+盈亏平衡获客成本 = 广告前贡献 / 获客用户
+目标获客成本 = 广告前贡献 - 目标利润
+安全空间 = 目标获客成本 - 当前获客成本
 ```
 
-Current < Target可考虑Scale；Target < Current < Break-even为Optimize；Current ≥ Break-even为Hold/Rework。
+当前值低于目标值时可考虑放量；当前值介于目标值与盈亏平衡值之间时进入优化；当前值达到或超过盈亏平衡值时暂停或返工。
 
-## 价格与BOM红线
+## 价格与物料成本红线
 
 ```text
-Floor ASP = Tax + Refund + Product Cost + Channel + Fulfillment + CAC + After-sales + Required Profit
-Maximum Allowable BOM = Net Revenue - Target Profit - Non-product Costs
+最低安全均价 = 税 + 退款 + 产品成本 + 渠道 + 履约 + 获客 + 售后 + 目标利润
+最高允许物料成本 = 净收入 - 目标利润 - 非产品成本
 ```
 
-Non-product Costs包含渠道、履约、营销、售后和运营。输出Full/Promo/Floor Price、Target ASP、Target BU Profit、Max CAC、Max Fulfillment、Max Channel Cost和Maximum BOM。
+非产品成本包含渠道、履约、营销、售后和运营。输出日常价、活动价、最低安全价、目标均价、目标BU利润、最高获客成本、最高履约成本、最高渠道成本和最高物料成本。
 
-## 回本
+## 回本、资金与敏感性
 
-- **Operating Break-even**：单台经营贡献为0的价格/CAC/销量边界。
-- **Project Break-even**：累计贡献利润覆盖研发、模具、工业设计、认证、首发内容、品牌投入和渠道进场等固定投入。
+- **经营盈亏平衡**：单台经营贡献为0的价格、获客成本或销量边界。
+- **项目回本**：累计贡献利润覆盖研发、模具、工业设计、认证、首发内容、品牌投入和渠道进场等固定投入。
+- **营运资金**：至少计算库存金额、库存持有天数、库存周转次数、资金占用和现金转换周期。
+- **敏感性**：测试平均售价-5%/-10%、销量-20%/-30%、物料成本+5%/+10%、获客成本+20%/+30%、退货率+3/+5个百分点、平台费+2个百分点、物流+10%/+20%，并按BU利润影响排序。
 
-```text
-Project Break-even Units = Fixed Investment / Positive Unit Contribution
-Break-even Month = First Month Where Cumulative Contribution ≥ Fixed Investment
-```
-
-单台贡献不为正时不得输出伪回本月份，直接标记Not Achievable。
-
-## 库存与资金
-
-至少计算Inventory、DOH、Inventory Turnover、Cash Occupied和Cash Conversion Cycle：`CCC = Inventory Days + Receivable Days - Payable Days`。会计利润为正不代表现金流安全。
-
-## 敏感性
-
-最低测试：ASP -5%/-10%；Volume -20%/-30%；BOM +5%/+10%；CAC +20%/+30%；Return +3pct/+5pct；Platform Fee +2pct；Logistics +10%/+20%。每项必须重算底层BU利润，并按影响排序。
+单台贡献不为正时不得输出虚假回本月份，应直接标记“无法回本”。
 
 ## 利润偏差桥
 
-对已上市产品把Actual Profit vs Budget Profit拆为Volume、Price、Mix、Cost、Marketing、Return和Fulfillment Effect。所有效应加总必须回到总利润差异；无法拆分的残差单列。
+已上市产品必须把“实际利润对比预算利润”拆为销量、价格、结构、成本、营销、退货和履约影响。所有效应加总必须回到总利润差异；无法拆分的残差单独列示。

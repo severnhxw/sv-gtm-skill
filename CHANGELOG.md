@@ -2,6 +2,19 @@
 
 All notable changes to SV-GTM are documented here.
 
+## [2.2.1] - 2026-08-24
+
+### Added
+
+- A Chinese-first version of the standalone operating-finance Skill, including a Chinese field glossary for the machine-readable schemas.
+- A fully localized 17-sheet Excel model with Chinese sheet names, inputs, financial line items, formula explanations, checks, decision states, and instructions.
+
+### Fixed
+
+- Included management expense in BU controllable expense and allowed all downstream profit, CAC, price-floor, BOM, and break-even thresholds to recalculate correctly.
+- Replaced English month labels and chart serial dates with readable `YYYY-MM` labels.
+- Improved Chinese header widths and financial variance formatting.
+
 ## [2.2.0] - 2026-08-20
 
 ### Added
@@ -53,6 +66,7 @@ All notable changes to SV-GTM are documented here.
 - Bilingual project documentation and a privacy-safe synthetic demo.
 - Community health files, contribution templates, validation workflow, and public roadmap.
 
+[2.2.1]: https://github.com/severnhxw/sv-gtm-skill/releases/tag/v2.2.1
 [2.2.0]: https://github.com/severnhxw/sv-gtm-skill/releases/tag/v2.2.0
 [2.1.0]: https://github.com/severnhxw/sv-gtm-skill/releases/tag/v2.1.0
 [1.0.0]: https://github.com/severnhxw/sv-gtm-skill/releases/tag/v1.0.0

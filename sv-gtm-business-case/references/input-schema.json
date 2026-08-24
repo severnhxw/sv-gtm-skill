@@ -1,6 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "SV-GTM Business Case Input",
+  "title": "SV-GTM 经营财务输入",
+  "description": "经营财务智能体的机器可读输入结构。字段中文含义见 schema-field-glossary-zh-CN.md。",
   "type": "object",
   "required": ["project", "measurement_basis", "scenarios"],
   "$defs": {

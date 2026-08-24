@@ -2,7 +2,7 @@
 
 The roadmap is outcome-based. Priorities may change when evidence from real users changes the order.
 
-## Shipped — v2.2
+## Shipped — v2.2.1
 
 - [x] Publish the core ten-layer GTM operating system.
 - [x] Add business-case, evidence, routing, schema, and report references.
@@ -14,6 +14,7 @@ The roadmap is outcome-based. Priorities may change when evidence from real user
 - [x] Publish a standalone Business Case Agent with machine-readable input and output schemas.
 - [x] Add a finance-ready Excel model with management P&L, unit economics, CAC, pricing, BOM, break-even, working capital, sensitivity, variance, and checks.
 - [x] Add reusable decision cards and targeted financial rework rules.
+- [x] Localize the standalone finance Skill and all 17 Excel sheets for Chinese users.
 
 ## Now — v2.x
 

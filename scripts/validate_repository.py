@@ -26,6 +26,7 @@ REQUIRED = [
     ROOT / "sv-gtm-business-case" / "assets" / "sv-gtm-business-case-template.xlsx",
     ROOT / "sv-gtm-business-case" / "references" / "input-schema.json",
     ROOT / "sv-gtm-business-case" / "references" / "output-schema.json",
+    ROOT / "sv-gtm-business-case" / "references" / "schema-field-glossary-zh-CN.md",
 ]
 
 DENY_PATTERNS = {
